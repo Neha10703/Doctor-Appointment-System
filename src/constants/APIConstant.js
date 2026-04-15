@@ -1,0 +1,9 @@
+export const API_PORT = "8080";
+export const API_BASE_URL = `http://localhost:${API_PORT}`;
+export const LOGIN_API_URL = `${API_BASE_URL}/login`;
+export const SIGNUP_API_URL = `${API_BASE_URL}/signUp`;
+export const GROUP_API_URL = `${API_BASE_URL}/groups`;
+export const ADMIN_API_URL = `${API_BASE_URL}/admins`;
+export const EXPENSE_API_URL = `${API_BASE_URL}/expenses`;
+export const GROUP_MEMBERS_API_URL =`${API_BASE_URL}/api/groups/members`;
+export const GROUP_EXPENSES_API_URL = `${API_BASE_URL}/api/groups/expenses`;
